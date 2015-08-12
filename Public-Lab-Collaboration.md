@@ -9,3 +9,9 @@ several days of data is available from our monitors in Wisconsin:
 [Knapp](https://data.sparkfun.com/streams/jqKMLWo58YivqG58yJ27)
 
 [Augusta](https://data.sparkfun.com/streams/yAVzvzDZrJTdQ8NZYlmv)
+
+the Dylos monitors have been deployed before.  [here is a writeup](http://publiclab.org/notes/mathew/06-12-2014/diy-dust-monitoring-dylos-in-wisconsin)
+
+We discussed the [passive monitors](http://publiclab.org/notes/mathew/08-21-2014/low-cost-passive-aerosol-monitors) that I'm working on deploying with Chicago State.
+
+
