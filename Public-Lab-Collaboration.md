@@ -3,3 +3,7 @@
 We setup a Raspberry pi running [Open Pipe Kit](http://openpipekit.org) for talking to our sensor, a dylos 1100 and [pagekite](pagekite.me) for remote SSH.
 
 we are currently serving data to a [Phant stream here.](https://data.sparkfun.com/streams/pwvJ7v7XDdim0MObQaEp)
+
+several days of data is available from our monitors in Wisconsin:
+[Knapp](https://data.sparkfun.com/streams/jqKMLWo58YivqG58yJ27)
+[Augusta](https://data.sparkfun.com/streams/yAVzvzDZrJTdQ8NZYlmv)
