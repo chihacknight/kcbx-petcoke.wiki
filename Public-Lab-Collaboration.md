@@ -6,4 +6,5 @@ we are currently serving data to a [Phant stream here.](https://data.sparkfun.co
 
 several days of data is available from our monitors in Wisconsin:
 [Knapp](https://data.sparkfun.com/streams/jqKMLWo58YivqG58yJ27)
+
 [Augusta](https://data.sparkfun.com/streams/yAVzvzDZrJTdQ8NZYlmv)
