@@ -15,3 +15,9 @@ the Dylos monitors have been deployed before.  [here is a writeup](http://public
 We discussed the [passive monitors](http://publiclab.org/notes/mathew/08-21-2014/low-cost-passive-aerosol-monitors) that I'm working on deploying with Chicago State.
 
 
+
+### New action items for alerts
+
+When users receive alerts, we will direct them to collect and report the sightings.  
+
+Connect Ben to Amber at Chicago State for collection instructions
