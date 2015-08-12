@@ -21,3 +21,13 @@ We discussed the [passive monitors](http://publiclab.org/notes/mathew/08-21-2014
 When users receive alerts, we will direct them to collect and report the sightings.  
 
 Connect Ben to Amber at Chicago State for collection instructions
+
+### App Ideas
+
+Photo guidelines
+
+File 311 complaint
+
+Tweet/Instagram
+
+Send to research team?
